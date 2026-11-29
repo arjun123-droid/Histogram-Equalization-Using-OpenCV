@@ -70,9 +70,9 @@ Display original color image, histogram, enhanced image, and enhanced histogram 
 ## Program
 
 ### Developed By:
-**Name: LINGESH D**
+**Name: ARJUN RS **
 
-### Register No: 212225230151
+### Register No: 212225240013
 
 ## Program
 ## 1. Import the required libraries and read the grayscale image.
